@@ -12,4 +12,4 @@ consulter, rechercher, s’inscrire et gérer les événements
 Jira, Confluence et GitHub
 
 # Lien vers la documentation
-[GitHub](https://efrei-team-gcwxv4ps.atlassian.net/wiki/spaces/~71202065d452563ec248e7b519f9bfa3efa354/pages/18251778/CampusConnect)
+[Documentation Confluence](https://efrei-team-gcwxv4ps.atlassian.net/wiki/spaces/~71202065d452563ec248e7b519f9bfa3efa354/pages/18251778/CampusConnect)
