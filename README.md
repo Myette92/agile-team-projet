@@ -1,6 +1,6 @@
 # Présentation et objectifs de campusconnect
 
-Dans le cadre d’un travail scolaire, nous (Chloé et Emy) avons pour projet de créer une plateforme qui permettrait non seulement à certaine personnes de partager leur projet ou événement mais aussi au étudiants d’en prendre connaissance. Sur cette plateforme, étudiants et organisateurs d'évènement pourront s’inscrire afin de découvrir ou de partager, en peu de temps un événement selon des centres d’intérêts diverses
+Dans le cadre d’un travail scolaire, nous avons pour projet de créer une plateforme qui permettrait non seulement à certaine personnes de partager leur projet ou événement mais aussi au étudiants d’en prendre connaissance. Sur cette plateforme, étudiants et organisateurs d'évènement pourront s’inscrire afin de découvrir ou de partager, en peu de temps un événement selon des centres d’intérêts diverses
 
 # Etat du projet
 application à l'état de prototype
